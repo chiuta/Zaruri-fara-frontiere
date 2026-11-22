@@ -3,7 +3,7 @@
   "slug": "zaruri-fara-frontiere",
   "name": "Zaruri fără frontiere — atlas de jocuri cu zaruri",
   "version": "2.3.3",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "Atlas de jocuri cu zaruri cu jocuri jucabile contra AI local: Generala, 10000, Zarul mincinos, Craps, Pig și altele. Offline, fără telemetrie.",
   "egress": [],
   "permissions": [
@@ -16,8 +16,8 @@
   "storageKeys": [
     "zaruri-fara-frontiere.state"
   ],
-  "sizeBytes": 1082359,
-  "sha256": "73f7b3b4e7abca35356a999bfb6fcfbafec6faec6040937cfcaebe7f179f55a8",
+  "sizeBytes": 1082419,
+  "sha256": "b98e2fb225a4a16a304d896d070d73afae0256e09a3e77ccc03a3be4d8a659c8",
   "csp": {
     "present": true,
     "directives": {
@@ -28,7 +28,8 @@
       "base-uri": "'none'",
       "form-action": "'none'",
       "manifest-src": "'self'",
-      "worker-src": "'self'"
+      "worker-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'none'"
