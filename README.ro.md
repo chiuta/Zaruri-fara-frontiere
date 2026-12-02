@@ -163,7 +163,7 @@ Un singur fișier, `index.html`: fără CDN, fără fonturi sau scripturi extern
 
 ## Licență
 
-MIT — vezi fișierul LICENSE.
+Apache-2.0 — vezi fișierul LICENSE.
 
 ## Autor
 
@@ -171,4 +171,4 @@ Alexandru-Ionuț Chiuță (Alexio).
 
 ## Rezumat
 
-Un atlas offline de jocuri cu zaruri într-un singur fișier, cu 26 de intrări; 12 se pot juca împotriva unui AI local, non-LLM (Generala, 10000/Farkle, varianta Greed, Perudo, Liar's dice clasic, Mia, Craps cu jetoane virtuale, Pig, Big Pig, Chicago, Shut the box, Poker dice), iar restul sunt doar în atlas. Zarurile folosesc `crypto.getRandomValues` cu eșantionare prin respingere (sămânță opțională). Fără rețea (CSP strict), fără telemetrie, nu este joc de noroc pe bani reali. Interfață în 8 limbi; textele lungi cu reguli există doar în română și engleză (celelalte limbi afișează engleza). AI-ul nu trișează. Variantele marcate ⚠ sunt aproximări sau alegeri proprii documentate. Licență: MIT (vezi LICENSE).
+Un atlas offline de jocuri cu zaruri într-un singur fișier, cu 26 de intrări; 12 se pot juca împotriva unui AI local, non-LLM (Generala, 10000/Farkle, varianta Greed, Perudo, Liar's dice clasic, Mia, Craps cu jetoane virtuale, Pig, Big Pig, Chicago, Shut the box, Poker dice), iar restul sunt doar în atlas. Zarurile folosesc `crypto.getRandomValues` cu eșantionare prin respingere (sămânță opțională). Fără rețea (CSP strict), fără telemetrie, nu este joc de noroc pe bani reali. Interfață în 8 limbi; textele lungi cu reguli există doar în română și engleză (celelalte limbi afișează engleza). AI-ul nu trișează. Variantele marcate ⚠ sunt aproximări sau alegeri proprii documentate. Licență: Apache-2.0 (vezi LICENSE).

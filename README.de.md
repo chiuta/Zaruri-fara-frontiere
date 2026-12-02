@@ -148,7 +148,7 @@ Sie benötigt keinen Build, keinen Server und keine Installation: Öffne `index.
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE.
+Apache-2.0 — siehe Datei LICENSE.
 
 ## Autor
 
@@ -156,4 +156,4 @@ Alexandru-Ionuț Chiuță (Alexio).
 
 ## Zusammenfassung
 
-Ein Offline-Atlas von Würfelspielen in einer einzigen Datei mit 26 Steckbriefen; 12 sind gegen eine lokale Nicht-LLM-KI spielbar (Generala, 10000/Farkle, Greed-Variante, Perudo, klassischer Lügenwürfel, Mia, Craps mit virtuellen Chips, Pig, Big Pig, Chicago, Shut the box, Pokerwürfel), der Rest steht nur im Atlas. Die Würfel nutzen `crypto.getRandomValues` mit Rejection Sampling (optionaler Seed). Kein Netzwerk (strikte CSP), keine Telemetrie, kein Glücksspiel um echtes Geld. Oberfläche in 8 Sprachen; lange Regeltexte gibt es nur auf Rumänisch und Englisch (die anderen Sprachen zeigen Englisch). Die KI schummelt nicht. Mit ⚠ gekennzeichnete Varianten sind Näherungen oder dokumentierte Hausentscheidungen. Lizenz: MIT (siehe LICENSE).
+Ein Offline-Atlas von Würfelspielen in einer einzigen Datei mit 26 Steckbriefen; 12 sind gegen eine lokale Nicht-LLM-KI spielbar (Generala, 10000/Farkle, Greed-Variante, Perudo, klassischer Lügenwürfel, Mia, Craps mit virtuellen Chips, Pig, Big Pig, Chicago, Shut the box, Pokerwürfel), der Rest steht nur im Atlas. Die Würfel nutzen `crypto.getRandomValues` mit Rejection Sampling (optionaler Seed). Kein Netzwerk (strikte CSP), keine Telemetrie, kein Glücksspiel um echtes Geld. Oberfläche in 8 Sprachen; lange Regeltexte gibt es nur auf Rumänisch und Englisch (die anderen Sprachen zeigen Englisch). Die KI schummelt nicht. Mit ⚠ gekennzeichnete Varianten sind Näherungen oder dokumentierte Hausentscheidungen. Lizenz: Apache-2.0 (siehe LICENSE).

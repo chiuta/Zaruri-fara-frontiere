@@ -148,7 +148,7 @@ Elle ne nécessite ni build, ni serveur, ni installation : ouvrez `index.html` d
 
 ## Licence
 
-MIT — voir le fichier LICENSE.
+Apache-2.0 — voir le fichier LICENSE.
 
 ## Auteur
 
@@ -156,4 +156,4 @@ Alexandru-Ionuț Chiuță (Alexio).
 
 ## Résumé
 
-Un atlas de jeux de dés hors ligne, en un seul fichier, de 26 fiches ; 12 sont jouables contre une IA locale non LLM (Generala, 10000/Farkle, variante Greed, Perudo, dés du menteur classique, Mia, Craps avec jetons virtuels, Pig, Big Pig, Chicago, Shut the box, dés de poker) et les autres sont uniquement dans l'atlas. Les dés utilisent `crypto.getRandomValues` avec rejection sampling (graine facultative). Pas de réseau (CSP stricte), pas de télémétrie, pas de jeu d'argent. Interface en 8 langues ; les textes longs des règles n'existent qu'en roumain et en anglais (les autres langues affichent l'anglais). L'IA ne triche pas. Les variantes marquées ⚠ sont des approximations ou des choix maison documentés. Licence : MIT (voir LICENSE).
+Un atlas de jeux de dés hors ligne, en un seul fichier, de 26 fiches ; 12 sont jouables contre une IA locale non LLM (Generala, 10000/Farkle, variante Greed, Perudo, dés du menteur classique, Mia, Craps avec jetons virtuels, Pig, Big Pig, Chicago, Shut the box, dés de poker) et les autres sont uniquement dans l'atlas. Les dés utilisent `crypto.getRandomValues` avec rejection sampling (graine facultative). Pas de réseau (CSP stricte), pas de télémétrie, pas de jeu d'argent. Interface en 8 langues ; les textes longs des règles n'existent qu'en roumain et en anglais (les autres langues affichent l'anglais). L'IA ne triche pas. Les variantes marquées ⚠ sont des approximations ou des choix maison documentés. Licence : Apache-2.0 (voir LICENSE).

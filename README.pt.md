@@ -148,7 +148,7 @@ Não requer compilação, servidor nem instalação: abra `index.html` num naveg
 
 ## Licença
 
-MIT — ver o ficheiro LICENSE.
+Apache-2.0 — ver o ficheiro LICENSE.
 
 ## Autor
 
@@ -156,4 +156,4 @@ Alexandru-Ionuț Chiuță (Alexio).
 
 ## Resumo
 
-Um atlas de jogos de dados offline, de ficheiro único, com 26 fichas; 12 são jogáveis contra uma IA local não LLM (Generala, 10000/Farkle, variante Greed, Perudo, dado do mentiroso clássico, Mia, Craps com fichas virtuais, Pig, Big Pig, Chicago, Shut the box, dados de póquer) e as restantes são apenas de atlas. Os dados usam `crypto.getRandomValues` com rejection sampling (semente opcional). Sem rede (CSP estrita), sem telemetria, não é jogo de azar a dinheiro. Interface em 8 idiomas; os textos longos das regras existem apenas em romeno e inglês (os outros idiomas mostram inglês). A IA não faz batota. As variantes assinaladas com ⚠ são aproximações ou escolhas caseiras documentadas. Licença: MIT (ver LICENSE).
+Um atlas de jogos de dados offline, de ficheiro único, com 26 fichas; 12 são jogáveis contra uma IA local não LLM (Generala, 10000/Farkle, variante Greed, Perudo, dado do mentiroso clássico, Mia, Craps com fichas virtuais, Pig, Big Pig, Chicago, Shut the box, dados de póquer) e as restantes são apenas de atlas. Os dados usam `crypto.getRandomValues` com rejection sampling (semente opcional). Sem rede (CSP estrita), sem telemetria, não é jogo de azar a dinheiro. Interface em 8 idiomas; os textos longos das regras existem apenas em romeno e inglês (os outros idiomas mostram inglês). A IA não faz batota. As variantes assinaladas com ⚠ são aproximações ou escolhas caseiras documentadas. Licença: Apache-2.0 (ver LICENSE).

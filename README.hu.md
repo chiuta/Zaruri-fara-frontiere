@@ -148,7 +148,7 @@ Nem igényel buildet, szervert vagy telepítést: nyisd meg az `index.html` fáj
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt.
+Apache-2.0 — lásd a LICENSE fájlt.
 
 ## Szerző
 
@@ -156,4 +156,4 @@ Alexandru-Ionuț Chiuță (Alexio).
 
 ## Összefoglaló
 
-Egyfájlos, offline kockajáték-atlasz 26 lappal; 12 játszható egy helyi, nem LLM-alapú MI ellen (Generala, 10000/Farkle, Greed-változat, Perudo, klasszikus hazudós kocka, Mia, Craps virtuális zsetonokkal, Pig, Big Pig, Chicago, Shut the box, pókerkockák), a többi csak az atlaszban szerepel. A kockák a `crypto.getRandomValues`-t használják rejection sampling-gel (opcionális seed). Nincs hálózat (szigorú CSP), nincs telemetria, nem pénzben játszott szerencsejáték. Felület 8 nyelven; a hosszú szabályszövegek csak románul és angolul léteznek (a többi nyelven angol jelenik meg). Az MI nem csal. A ⚠ jelölésű változatok közelítések vagy dokumentált házi döntések. Licenc: MIT (lásd LICENSE).
+Egyfájlos, offline kockajáték-atlasz 26 lappal; 12 játszható egy helyi, nem LLM-alapú MI ellen (Generala, 10000/Farkle, Greed-változat, Perudo, klasszikus hazudós kocka, Mia, Craps virtuális zsetonokkal, Pig, Big Pig, Chicago, Shut the box, pókerkockák), a többi csak az atlaszban szerepel. A kockák a `crypto.getRandomValues`-t használják rejection sampling-gel (opcionális seed). Nincs hálózat (szigorú CSP), nincs telemetria, nem pénzben játszott szerencsejáték. Felület 8 nyelven; a hosszú szabályszövegek csak románul és angolul léteznek (a többi nyelven angol jelenik meg). Az MI nem csal. A ⚠ jelölésű változatok közelítések vagy dokumentált házi döntések. Licenc: Apache-2.0 (lásd LICENSE).

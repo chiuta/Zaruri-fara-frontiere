@@ -148,7 +148,7 @@ No necesita compilación, servidor ni instalación: abre `index.html` en un nave
 
 ## Licencia
 
-MIT — véase el archivo LICENSE.
+Apache-2.0 — véase el archivo LICENSE.
 
 ## Autor
 
@@ -156,4 +156,4 @@ Alexandru-Ionuț Chiuță (Alexio).
 
 ## Resumen
 
-Un atlas de juegos de dados sin conexión, de un solo archivo, con 26 fichas; 12 son jugables contra una IA local no LLM (Generala, 10000/Farkle, variante Greed, Perudo, dado del mentiroso clásico, Mia, Craps con fichas virtuales, Pig, Big Pig, Chicago, Shut the box, dados de póker) y el resto son solo de atlas. Los dados usan `crypto.getRandomValues` con rejection sampling (semilla opcional). Sin red (CSP estricta), sin telemetría, no es juego de azar con dinero. Interfaz en 8 idiomas; los textos largos de las reglas existen solo en rumano e inglés (los demás idiomas muestran inglés). La IA no hace trampas. Las variantes marcadas ⚠ son aproximaciones o elecciones caseras documentadas. Licencia: MIT (véase LICENSE).
+Un atlas de juegos de dados sin conexión, de un solo archivo, con 26 fichas; 12 son jugables contra una IA local no LLM (Generala, 10000/Farkle, variante Greed, Perudo, dado del mentiroso clásico, Mia, Craps con fichas virtuales, Pig, Big Pig, Chicago, Shut the box, dados de póker) y el resto son solo de atlas. Los dados usan `crypto.getRandomValues` con rejection sampling (semilla opcional). Sin red (CSP estricta), sin telemetría, no es juego de azar con dinero. Interfaz en 8 idiomas; los textos largos de las reglas existen solo en rumano e inglés (los demás idiomas muestran inglés). La IA no hace trampas. Las variantes marcadas ⚠ son aproximaciones o elecciones caseras documentadas. Licencia: Apache-2.0 (véase LICENSE).

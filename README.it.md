@@ -148,7 +148,7 @@ Non richiede build, server né installazione: apri `index.html` in un browser mo
 
 ## Licenza
 
-MIT — vedi il file LICENSE.
+Apache-2.0 — vedi il file LICENSE.
 
 ## Autore
 
@@ -156,4 +156,4 @@ Alexandru-Ionuț Chiuță (Alexio).
 
 ## Riepilogo
 
-Un atlante di giochi di dadi offline in un unico file, con 26 schede; 12 sono giocabili contro un'IA locale non LLM (Generala, 10000/Farkle, variante Greed, Perudo, dado del bugiardo classico, Mia, Craps con gettoni virtuali, Pig, Big Pig, Chicago, Shut the box, dadi poker) e le altre sono solo nell'atlante. I dadi usano `crypto.getRandomValues` con rejection sampling (seed facoltativo). Nessuna rete (CSP rigorosa), nessuna telemetria, non è gioco d'azzardo con denaro. Interfaccia in 8 lingue; i testi lunghi delle regole esistono solo in rumeno e inglese (le altre lingue mostrano l'inglese). L'IA non bara. Le varianti contrassegnate ⚠ sono approssimazioni o scelte casalinghe documentate. Licenza: MIT (vedi LICENSE).
+Un atlante di giochi di dadi offline in un unico file, con 26 schede; 12 sono giocabili contro un'IA locale non LLM (Generala, 10000/Farkle, variante Greed, Perudo, dado del bugiardo classico, Mia, Craps con gettoni virtuali, Pig, Big Pig, Chicago, Shut the box, dadi poker) e le altre sono solo nell'atlante. I dadi usano `crypto.getRandomValues` con rejection sampling (seed facoltativo). Nessuna rete (CSP rigorosa), nessuna telemetria, non è gioco d'azzardo con denaro. Interfaccia in 8 lingue; i testi lunghi delle regole esistono solo in rumeno e inglese (le altre lingue mostrano l'inglese). L'IA non bara. Le varianti contrassegnate ⚠ sono approssimazioni o scelte casalinghe documentate. Licenza: Apache-2.0 (vedi LICENSE).
