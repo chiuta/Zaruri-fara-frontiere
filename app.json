@@ -16,8 +16,8 @@
   "storageKeys": [
     "zaruri-fara-frontiere.state"
   ],
-  "sizeBytes": 1135107,
-  "sha256": "cc1ef2115b28dca5630d287e3aee74966133c4d8f5eda673f50ccc67cba88747",
+  "sizeBytes": 1135294,
+  "sha256": "bc423ff8b2f26b80d7bae320f7f9fd6bce3f88174d8d67c379c62edad09f456e",
   "csp": {
     "present": true,
     "directives": {
@@ -92,5 +92,16 @@
   "selfSerializing": false,
   "bundleKeys": [
     "zff"
-  ]
+  ],
+  "quality": {
+    "scores": {
+      "perf": 38,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
