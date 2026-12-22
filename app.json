@@ -16,8 +16,8 @@
   "storageKeys": [
     "zaruri-fara-frontiere.state"
   ],
-  "sizeBytes": 1139347,
-  "sha256": "5a34885b2107e4c47361e73311d8a16b2de04e23e096f17239d338db3f4207c4",
+  "sizeBytes": 1140668,
+  "sha256": "f0f6ca3c8313e0ac2fd73298221a1471505ee6ffb8aed1dbc51e3731a753a9ca",
   "csp": {
     "present": true,
     "directives": {
