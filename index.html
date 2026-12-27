@@ -7220,7 +7220,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 <meta name="application-version" content="2.4.1">
 <meta name="last-updated" content="2026-12-27">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-0INxaUrb7CH31L5UL2m4MZLmA+B8kk3HwrJuae11/YY=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-kEKbY7v4hHL9akimFHjBfDtJleZ0zJBfNpAdGdb67Ws=' 'sha256-n3peuF5st72c6adudSVKlNk4Z4UVJPslqwCNZpdpQts=' 'sha256-m/aYsz+xOyJQM3de7gwGwqT7VgZsHVlOsuSCXziEqlc=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-0INxaUrb7CH31L5UL2m4MZLmA+B8kk3HwrJuae11/YY=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-kEKbY7v4hHL9akimFHjBfDtJleZ0zJBfNpAdGdb67Ws=' 'sha256-n3peuF5st72c6adudSVKlNk4Z4UVJPslqwCNZpdpQts=' 'sha256-AdOY91rIJCU/LBceVbEy3OUEgMEZJtqwTLHeFgIX/Nk=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
 <title>Zaruri fără frontiere — atlas de jocuri cu zaruri</title>
 <link rel="canonical" href="https://zaruri-fara-frontiere.chiuta.ro/">
@@ -9561,7 +9561,7 @@ function loadStore() {
         if (/^[a-z0-9]{2,16}$/.test(k) && s && typeof s === 'object') App.store.stats[k] = { w: s.w | 0, l: s.l | 0, d: s.d | 0, best: Number.isFinite(Number(s.best)) ? Number(s.best) : 0 };
       });
     }
-    if (o.rules && typeof o.rules === 'object' && JSON.stringify(o.rules).length < 400000) App.rulesSaved = o.rules;
+    if (o.rules && typeof o.rules === 'object' && JSON.stringify(o.rules).length < 900000) App.rulesSaved = o.rules;
     if (typeof o.simExpr === 'string' && o.simExpr.length > 0 && o.simExpr.length <= 120) App.simExpr = o.simExpr;
     if (Number.isInteger(o.simQty) && o.simQty >= 1 && o.simQty <= 100) App.simQty = o.simQty;
     if (Array.isArray(o.hist)) App.simHist = o.hist.filter(function (h) { return typeof h === 'string' && h.length <= 300; }).slice(0, 50);
@@ -11191,7 +11191,7 @@ window.ZFF.RULES = R;
 const Z = window.ZFF, U = window.ZFF_UI, R = Z.RULES, App = U.App;
 const el = U.el, t = U.t, clear = U.clear, $ = U.$;
 const MAX_FILE = 96 * 1024, MAX_HIST = 200;
-let sys = null, presetId = 'dnd', custom = null, hist = [], lastOut = null, shared = { name: '', nonce: '', commit: '', round: '1' }, loaded = false;
+let sys = null, presetId = 'dnd', custom = null, hist = [], lastOut = null, rejected = null, shared = { name: '', nonce: '', commit: '', round: '1' }, loaded = false;
 
 function presets() {
   const succ = t('rl_succ'), fail = t('rl_fail');
@@ -11215,17 +11215,19 @@ function presets() {
 const PRESET_IDS = ['dnd', 'pbta', 'wod', 'fate', 'd6p'];
 function currentPreset() { const P = presets(); return R.parseSystem(P[presetId]).system; }
 function setSystem(s, keepHist) { sys = s; if (!keepHist) { hist = []; lastOut = null; } }
-function persist() { App.rulesSaved = { preset: presetId, custom: custom, hist: hist.slice(-MAX_HIST) }; U.save(); }
+function persist() { App.rulesSaved = { preset: presetId, custom: custom, hist: hist.slice(-MAX_HIST) }; if (rejected) App.rulesSaved.rejected = rejected; U.save(); }
 function load() {
   if (loaded) return; loaded = true;
   const sv = App.rulesSaved;
   if (sv && typeof sv === 'object') {
-    if (sv.custom) { const p = R.parseSystem(sv.custom); if (p.system) { custom = sv.custom; sys = p.system; presetId = 'custom'; } }
+    if (sv.custom) { const p = R.parseSystem(sv.custom); if (p.system) { custom = sv.custom; if (sv.preset === 'custom') { sys = p.system; presetId = 'custom'; } } }
     if (!sys && PRESET_IDS.indexOf(sv.preset) >= 0) presetId = sv.preset;
   }
   if (!sys) sys = currentPreset();
-  if (sv && Array.isArray(sv.hist) && sv.hist.length <= MAX_HIST) {
-    try { const slice = sv.hist; if (slice.length && R.verifyHistory(sys, slice).ok) hist = slice; } catch (e) { hist = []; }
+  if (sv && sv.rejected && Array.isArray(sv.rejected.entries)) rejected = sv.rejected;
+  if (sv && Array.isArray(sv.hist) && sv.hist.length) {
+    let v; try { v = sv.hist.length <= MAX_HIST ? R.verifyHistory(sys, sv.hist) : { ok: false, i: MAX_HIST + 1, why: 'hash' }; } catch (e) { v = { ok: false, i: 1, why: 'hash' }; }
+    if (v.ok) hist = sv.hist; else rejected = { system: sys, entries: sv.hist, i: v.i, why: v.why }; /* nu se aruncă: se poate exporta */
   }
 }
 function download(name, text) {
@@ -11279,7 +11281,7 @@ function render() {
   const sel = el('select', { id: 'rl-sys', 'aria-label': t('rl_system') });
   const P = presets();
   PRESET_IDS.forEach(function (id) { sel.appendChild(el('option', { value: id, text: P[id].name })); });
-  if (custom) sel.appendChild(el('option', { value: 'custom', text: sys.name + ' (' + t('rl_custom') + ')' }));
+  if (custom) sel.appendChild(el('option', { value: 'custom', text: custom.name + ' (' + t('rl_custom') + ')' }));
   sel.value = presetId;
   sel.addEventListener('change', function () {
     if (sel.value === 'custom') { const p = R.parseSystem(custom); if (p.system) setSystem(p.system); presetId = 'custom'; }
@@ -11411,12 +11413,15 @@ function render() {
     el('div', { class: 'row sp' }, el('h3', { text: t('rl_hist') }), el('span', { class: 'row' },
       el('button', { type: 'button', class: 'btn', id: 'rl-verify', onclick: function () { const v = R.verifyHistory(sys, hist); vres.textContent = v.ok ? t('rl_vok', { n: v.n }) : t('rl_vbad', { i: v.i, w: t('rl_why_' + v.why) }); } }, t('rl_verify')),
       el('button', { type: 'button', class: 'btn', id: 'rl-export', onclick: function () { download('zaruri-istoric.json', JSON.stringify({ format: R.HFORMAT, system: sys, entries: hist }, null, 1)); } }, t('rl_export')),
-      el('button', { type: 'button', class: 'btn', id: 'rl-clear', onclick: function () { hist = []; lastOut = null; persist(); drawHist(); clear(out); vres.textContent = ''; } }, t('sim_clear')))),
+      el('button', { type: 'button', class: 'btn', id: 'rl-clear', onclick: function () { hist = []; rejected = null; lastOut = null; persist(); drawHist(); clear(out); vres.textContent = ''; const w = $('#rl-rejected'); if (w) w.remove(); } }, t('sim_clear')))),
     el('p', { class: 'muted', text: t('rl_hist_note') }),
-    el('div', { class: 'field' }, el('label', { for: 'rl-hfile', text: t('rl_import_hist') }), hfile), vres, list));
+    el('div', { class: 'field' }, el('label', { for: 'rl-hfile', text: t('rl_import_hist') }), hfile), vres,
+    rejected ? el('div', { class: 'notice warn', id: 'rl-rejected', role: 'alert' }, el('p', { text: t('rl_vbad', { i: rejected.i, w: t('rl_why_' + rejected.why) }) }),
+      el('button', { type: 'button', class: 'btn', onclick: function () { download('zaruri-istoric-respins.json', JSON.stringify({ format: R.HFORMAT, system: rejected.system, entries: rejected.entries }, null, 1)); } }, t('rl_export'))) : '',
+    list));
   drawOut(); drawHist();
 }
-window.ZFF_RULES = { reset: function () { loaded = false; sys = null; custom = null; hist = []; lastOut = null; presetId = 'dnd'; }, render: render, state: function () { return { sys: sys, hist: hist, preset: presetId }; }, loadSystem: function (o) { const p = R.parseSystem(o); if (p.system) { custom = o; presetId = 'custom'; setSystem(p.system); persist(); } return p; } };
+window.ZFF_RULES = { reset: function () { loaded = false; sys = null; custom = null; rejected = null; hist = []; lastOut = null; presetId = 'dnd'; }, render: render, state: function () { return { sys: sys, hist: hist, preset: presetId }; }, loadSystem: function (o) { const p = R.parseSystem(o); if (p.system) { custom = o; presetId = 'custom'; setSystem(p.system); persist(); } return p; } };
 })();
 
 window.ZFF_UI.init();
